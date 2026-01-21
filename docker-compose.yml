@@ -1,0 +1,18 @@
+version: '3'
+services:
+  php-fpm:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        USERNAME: nc0
+        UID: 501
+        MAIL: nicolas.paul1@univ-orleans.fr
+        NAME: "Nicolas Paul"
+    container_name: tp1-server
+    volumes:
+    - ./server:/var/www/html
+    ports:
+    - "8000:8000"
+    environment:
+      PHP_IDE_CONFIG: serverName=contacts
