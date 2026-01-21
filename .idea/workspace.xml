@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ce573965-3a55-450c-b6c3-2bca38d3e863" name="Changes" comment="" />
+    <list default="true" id="ce573965-3a55-450c-b6c3-2bca38d3e863" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/fr/univorleans/webapis/Person.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/fr/univorleans/webapis/Person.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/fr/univorleans/webapis/Phone.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/fr/univorleans/webapis/Phone.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -104,7 +108,7 @@
       <workItem from="1769006087557" duration="2138000" />
       <workItem from="1769009233538" duration="220000" />
       <workItem from="1769009874599" duration="207000" />
-      <workItem from="1769011375647" duration="2086000" />
+      <workItem from="1769011375647" duration="3176000" />
     </task>
     <servers />
   </component>
